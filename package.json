@@ -1,0 +1,13 @@
+{
+  "name": "partb-cypress-e2e",
+  "version": "1.0.0",
+  "description": "Part B - Cypress E2E testing (Automated Software Testing CSE482) - Eman Fatima Nisar SP23-BSE-053",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.15.0"
+  }
+}
